@@ -283,12 +283,22 @@ $specialPageAliases['tr'] = [
 	'WhosOnline' => [ 'KimÇevrimiçi' ],
 ];
 
-/** Simplified Chinese (中文（简体）‎) */
-$specialPageAliases['zh-hans'] = [
-	'WhosOnline' => [ '在线列表' ],
+/** Chinese (中文) */
+$specialPageAliases['zh'] = [
+	'WhosOnline' => [ 'WhosOnline' ],
 ];
 
-/** Traditional Chinese (中文（繁體）‎) */
+/** Simplified Chinese (中文（简体）) */
+$specialPageAliases['zh-hans'] = [
+	'WhosOnline' => [ '在线用户列表', '在线列表' ],
+];
+
+/** Traditional Chinese (中文（繁體）) */
 $specialPageAliases['zh-hant'] = [
-	'WhosOnline' => [ '線上清單', '線上列表', '誰在線上' ],
+	'WhosOnline' => [ '線上使用者清單', '線上清單', '線上列表', '誰在線上' ],
+];
+
+/** Chinese (Hong Kong) (中文（香港）) */
+$specialPageAliases['zh-hk'] = [
+	'WhosOnline' => [ '線上用戶列表', '線上列表' ],
 ];
