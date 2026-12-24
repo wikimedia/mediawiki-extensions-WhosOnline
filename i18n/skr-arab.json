@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"whosonline": "کون آن لائن ہے",
+	"whosonline-desc": "[[Special:WhosOnline|فہرست]] ݙکھیندے لاگ ان تھئے تے گمنام صارفاں دی جیڑھے ہݨ آن لائن ہن",
+	"apihelp-query+whosonline-example-1": "ہݨ آن لائن سارے رجسٹرڈ ورتن آلے لسٹ کرو",
+	"apihelp-query+whosonline-example-2": "ہݨ آن لائن 5 رجسٹرڈ ورتن آلے لسٹ کرو",
+	"apihelp-query+whosonline-example-3": "ہݨ آن لائن 5 رجسٹرڈ ورتن آلے لسٹ کرو، پہلے 15 اندراج چھوڑ کے",
+	"apihelp-query+whosonline-summary": "ہݨ آن لائن ورتن آلیاں دی لسٹ گھنو",
+	"apihelp-query+whosonline-param-limit": "واپس کرݨ آلے ورتن آلیاں دی ڳݨتری محدود کرو",
+	"apihelp-query+whosonline-param-offset": "واپس کرݨ آلی ورتن آلا لسٹ دا آفسیٹ"
+}
